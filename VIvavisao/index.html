@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VivaVisão - Início</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #222;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .conteudo-principal {
+            text-align: center;
+            padding: 100px 20px 40px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .conteudo-principal h2 {
+            font-size: 45px;
+            margin-bottom: 20px;
+            color: #111827;
+        }
+
+        .conteudo-principal p {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        .botoes-acao {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 14px 28px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #1d4ed8;
+        }
+
+        /* Texto simples no canto */
+        .fundadores-texto {
+            max-width: 800px;
+            margin: 60px auto 20px;
+            padding: 0 20px;
+            text-align: left;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #080d18;
+            color: #aaa;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .conteudo-principal h2 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>VivaVisão</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="fotos.html">Fotos</a>
+            <a href="videos.html">Vídeos</a>
+            <a href="prompts.html">Prompts</a>
+        </nav>
+    </header>
+
+    <div class="conteudo-principal">
+        <h2>Bem-vindo ao Projeto VivaVisão</h2>
+        <p>Veja nosso projeto contendo fotografias exclusivas, produções audiovisuais e os códigos que utilizamos em nosso trabalho.</p>
+        
+        <div class="botoes-acao">
+            <a href="fotos.html" class="btn"> Ver Fotos</a>
+            <a href="videos.html" class="btn"> Ver Vídeos</a>
+            <a href="prompts.html" class="btn"> Ver Codigo</a>
+        </div>
+    </div>
+
+    <!-- Texto simples dos fundadores no canto -->
+    <div class="fundadores-texto">
+        <p><strong>Fundadores:</strong> Nº 04 Emilly | Nº 10 Kauan | Nº 19 Nicolly | Nº 24 Vitoria | Nº 28 Ryan | Nº 29 Adryan</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 VivaVisão. Todos os direitos reservados.</p>
+    </footer>
+
+</body>

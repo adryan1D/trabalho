@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VivaVisão - Vídeos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #222;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .titulo {
+            text-align: center;
+            padding: 70px 20px 40px;
+        }
+
+        .titulo h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .titulo p {
+            color: #666;
+        }
+
+        .videos {
+            width: 84%;
+            max-width: 700px; /* Limita a largura para o vídeo único não ficar gigante */
+            margin: auto;
+            padding-bottom: 70px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .video {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            width: 100%;
+        }
+
+        .video video {
+            width: 100%;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .video h3 {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        .voltar {
+            display: block;
+            width: fit-content;
+            margin: 0 auto 50px;
+            padding: 13px 25px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #080d18;
+            color: #aaa;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .titulo h2 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>VivaVisão</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="fotos.html">Fotos</a>
+            <a href="videos.html">Vídeos</a>
+            <a href="prompts.html">Prompts</a>
+        </nav>
+    </header>
+
+    <div class="titulo">
+        <h2>🎬 Vídeo</h2>
+        <p>Confira nosso projeto audiovisual.</p>
+    </div>
+
+    <div class="videos">
+        <div class="video">
+            <video controls>
+                <source src="videos/video1.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+            <h3>Meu Vídeo</h3>
+        </div>
+    </div>
+
+    <a href="index.html" class="voltar">
+        ← Voltar para o início
+    </a>
+
+    <footer>
+        <p>&copy; 2026 VivaVisão. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
